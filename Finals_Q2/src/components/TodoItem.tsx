@@ -7,15 +7,19 @@ export default function TodoItem({ todo }: any) {
   const [open, setOpen] = useState(false);
 
   return (
-    <li>
-      {todo.title}
+    <div className="todo-item">
+      <span>{todo.title}</span>
 
-      <button onClick={() => deleteTodo(todo.id)}>Delete</button>
-      <button onClick={() => setOpen(true)}>Edit</button>
+      <div className="button-group">
+        <button className="btn-edit" onClick={() => setOpen(true)}>
+          Edit
+        </button>
+        <button className="btn-delete" onClick={() => deleteTodo(todo.id)}>
+          Delete
+        </button>
+      </div>
 
-      {open && (
-        <EditTodoModal todo={todo} onClose={() => setOpen(false)} />
-      )}
-    </li>
+      {open && <EditTodoModal todo={todo} onClose={() => setOpen(false)} />}
+    </div>
   );
 }

@@ -13,8 +13,14 @@ export default function AddTodoForm() {
 
   return (
     <div>
-      <input value={title} onChange={e => setTitle(e.target.value)} />
-      <button onClick={handleSubmit}>Add</button>
+      <input
+        placeholder="Enter a new task..."
+        value={title}
+        onChange={(e) => setTitle(e.target.value)}
+      />
+      <button className="btn-add" onClick={handleSubmit}>
+        Add Task
+      </button>
     </div>
   );
 }

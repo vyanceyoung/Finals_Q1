@@ -15,7 +15,7 @@ export const ThemeProvider = ({ children }: { children: ReactNode }) => {
   return (
     <ThemeContext.Provider value={{ darkMode, toggleTheme }}>
       <div style={{
-        background: darkMode ? "#111" : "#fff",
+        background: "transparent", 
         color: darkMode ? "#fff" : "#000",
         minHeight: "100vh"
       }}>

@@ -36,3 +36,4 @@ C:\Users\vyanc\TodoApi\Finals_Q1\bin\Debug\net10.0\Finals_Q2\package.json
 C:\Users\vyanc\TodoApi\Finals_Q1\bin\Debug\net10.0\Finals_Q2\tsconfig.app.json
 C:\Users\vyanc\TodoApi\Finals_Q1\bin\Debug\net10.0\Finals_Q2\tsconfig.json
 C:\Users\vyanc\TodoApi\Finals_Q1\bin\Debug\net10.0\Finals_Q2\tsconfig.node.json
+C:\Users\vyanc\TodoApi\Finals_Q1\obj\Debug\net10.0\Finals_Q1.sourcelink.json

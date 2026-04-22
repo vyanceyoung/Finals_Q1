@@ -4,15 +4,16 @@ import AboutPage from "./pages/AboutPage";
 
 export default function App() {
   return (
-    <div>
-      <nav>
-        <Link to="/">Todos</Link> | <Link to="/about">About</Link>
+    <>
+      <nav className="navbar">
+        <Link to="/">Todos</Link>
+        <Link to="/about">About</Link>
       </nav>
 
       <Routes>
         <Route path="/" element={<TodoPage />} />
         <Route path="/about" element={<AboutPage />} />
       </Routes>
-    </div>
+    </>
   );
 }

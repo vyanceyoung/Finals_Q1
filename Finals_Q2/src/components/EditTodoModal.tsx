@@ -5,17 +5,18 @@ export default function EditTodoModal({ todo, onClose }: any) {
   const { updateTodo } = useTodos();
   const [title, setTitle] = useState(todo.title);
 
-  const handleUpdate = () => {
+  const handleSave = () => {
     updateTodo(todo.id, { title });
     onClose();
   };
 
   return (
-    <div style={{ background: "#00000080", position: "fixed", top: 0 }}>
-      <div style={{ background: "white", padding: 20 }}>
-        <input value={title} onChange={e => setTitle(e.target.value)} />
-        <button onClick={handleUpdate}>Save</button>
-        <button onClick={onClose}>Close</button>
+    <div className="modal-overlay">
+      <div className="modal-card">
+        <h3>Edit Task</h3>
+        <input value={title} onChange={(e) => setTitle(e.target.value)} />
+        <button className="btn-add" onClick={handleSave}>Save</button>
+        <button className="btn-delete" onClick={onClose}>Cancel</button>
       </div>
     </div>
   );

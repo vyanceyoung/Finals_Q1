@@ -4,11 +4,13 @@ import TodoItem from "./TodoItem";
 export default function TodoList() {
   const { todos } = useTodos();
 
+  console.log("TODOS:", todos); // 👈 ADD THIS
+
   return (
-    <ul>
-      {todos.map(t => (
+    <div>
+      {todos.map((t) => (
         <TodoItem key={t.id} todo={t} />
       ))}
-    </ul>
+    </div>
   );
 }
